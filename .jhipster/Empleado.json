@@ -1,0 +1,60 @@
+{
+  "annotations": {
+    "changelogDate": "20260313041136"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "nombres",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "apellidos",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "correo",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "nroCelular",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "fechacontrato",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "salario",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "comisionPorcentaje",
+      "fieldType": "Long"
+    }
+  ],
+  "name": "Empleado",
+  "pagination": "infinite-scroll",
+  "relationships": [
+    {
+      "otherEntityName": "trabajo",
+      "otherEntityRelationshipName": "empleado",
+      "relationshipName": "trabajo",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-many"
+    },
+    {
+      "otherEntityName": "empleado",
+      "relationshipName": "inmediatosuperior",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    },
+    {
+      "otherEntityName": "departamento",
+      "relationshipName": "departamento",
+      "relationshipSide": "right",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "searchEngine": "no"
+}

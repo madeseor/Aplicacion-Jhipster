@@ -1,0 +1,29 @@
+{
+  "fsi2026App": {
+    "direccion": {
+      "home": {
+        "title": "Direccions",
+        "refreshListLabel": "Refrescar lista",
+        "createLabel": "Crear nuevo Direccion",
+        "createOrEditLabel": "Crear o editar Direccion",
+        "notFound": "Ningún Direccions encontrado"
+      },
+      "created": "Un nuevo Direccion ha sido creado con el identificador {{ param }}",
+      "updated": "Un Direccion ha sido actualizado con el identificador {{ param }}",
+      "deleted": "Un Direccion ha sido eliminado con el identificador {{ param }}",
+      "delete": {
+        "question": "¿Seguro que quiere eliminar Direccion {{ id }}?"
+      },
+      "detail": {
+        "title": "Direccion"
+      },
+      "id": "ID",
+      "calle": "Calle",
+      "codigoPostal": "Codigo Postal",
+      "ciudad": "Ciudad",
+      "provincia": "Provincia",
+      "pais": "Pais",
+      "departamento": "Departamento"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "annotations": {
+    "changelogDate": "20260313041132"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "nombrePais",
+      "fieldType": "String"
+    }
+  ],
+  "name": "Pais",
+  "relationships": [
+    {
+      "otherEntityName": "region",
+      "relationshipName": "region",
+      "relationshipSide": "left",
+      "relationshipType": "one-to-one"
+    }
+  ],
+  "searchEngine": "no",
+  "service": "serviceImpl"
+}

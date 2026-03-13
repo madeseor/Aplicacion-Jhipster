@@ -1,0 +1,16 @@
+{
+  "annotations": {
+    "changelogDate": "20260313041131"
+  },
+  "applications": "*",
+  "fields": [
+    {
+      "fieldName": "nombreRegion",
+      "fieldType": "String"
+    }
+  ],
+  "name": "Region",
+  "relationships": [],
+  "searchEngine": "no",
+  "service": "serviceImpl"
+}

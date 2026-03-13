@@ -1,0 +1,26 @@
+{
+  "fsi2026App": {
+    "tarea": {
+      "home": {
+        "title": "Tareas",
+        "refreshListLabel": "Refresh list",
+        "createLabel": "Create a new Tarea",
+        "createOrEditLabel": "Create or edit a Tarea",
+        "notFound": "No Tareas found"
+      },
+      "created": "A new Tarea is created with identifier {{ param }}",
+      "updated": "A Tarea is updated with identifier {{ param }}",
+      "deleted": "A Tarea is deleted with identifier {{ param }}",
+      "delete": {
+        "question": "Are you sure you want to delete Tarea {{ id }}?"
+      },
+      "detail": {
+        "title": "Tarea"
+      },
+      "id": "ID",
+      "titulo": "Titulo",
+      "descripcion": "Descripcion",
+      "trabajo": "Trabajo"
+    }
+  }
+}
