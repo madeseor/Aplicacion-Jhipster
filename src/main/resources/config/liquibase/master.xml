@@ -20,6 +20,10 @@
     <include file="config/liquibase/changelog/20260313041136_added_entity_Empleado.xml" relativeToChangelogFile="false"/>
     <include file="config/liquibase/changelog/20260313041137_added_entity_Trabajo.xml" relativeToChangelogFile="false"/>
     <include file="config/liquibase/changelog/20260313041138_added_entity_Contrato.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260315000404_added_entity_Pasajero.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260315000405_added_entity_Reserva.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260315000406_added_entity_Vuelo.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260315000407_added_entity_Asiento.xml" relativeToChangelogFile="false"/>
     <!-- jhipster-needle-liquibase-add-changelog - JHipster will add liquibase changelogs here -->
     <include file="config/liquibase/changelog/20260313041132_added_entity_constraints_Pais.xml" relativeToChangelogFile="false"/>
     <include file="config/liquibase/changelog/20260313041133_added_entity_constraints_Direccion.xml" relativeToChangelogFile="false"/>
@@ -27,6 +31,7 @@
     <include file="config/liquibase/changelog/20260313041136_added_entity_constraints_Empleado.xml" relativeToChangelogFile="false"/>
     <include file="config/liquibase/changelog/20260313041137_added_entity_constraints_Trabajo.xml" relativeToChangelogFile="false"/>
     <include file="config/liquibase/changelog/20260313041138_added_entity_constraints_Contrato.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20260315000405_added_entity_constraints_Reserva.xml" relativeToChangelogFile="false"/>
     <!-- jhipster-needle-liquibase-add-constraints-changelog - JHipster will add liquibase constraints changelogs here -->
     <!-- jhipster-needle-liquibase-add-incremental-changelog - JHipster will add incremental liquibase changelogs here -->
 </databaseChangeLog>

@@ -62,6 +62,13 @@ public class CacheConfiguration {
             createCache(cm, com.udea.domain.Trabajo.class.getName());
             createCache(cm, com.udea.domain.Trabajo.class.getName() + ".tareas");
             createCache(cm, com.udea.domain.Contrato.class.getName());
+            createCache(cm, com.udea.domain.Pasajero.class.getName());
+            createCache(cm, com.udea.domain.Pasajero.class.getName() + ".reservas");
+            createCache(cm, com.udea.domain.Reserva.class.getName());
+            createCache(cm, com.udea.domain.Vuelo.class.getName());
+            createCache(cm, com.udea.domain.Vuelo.class.getName() + ".reservas");
+            createCache(cm, com.udea.domain.Asiento.class.getName());
+            createCache(cm, com.udea.domain.Asiento.class.getName() + ".reservas");
             // jhipster-needle-ehcache-add-entry
         };
     }

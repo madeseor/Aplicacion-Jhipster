@@ -11,6 +11,10 @@ import Tarea from './tarea';
 import Empleado from './empleado';
 import Trabajo from './trabajo';
 import Contrato from './contrato';
+import Pasajero from './pasajero';
+import Reserva from './reserva';
+import Vuelo from './vuelo';
+import Asiento from './asiento';
 /* jhipster-needle-add-route-import - JHipster will add routes here */
 
 export default () => {
@@ -26,6 +30,10 @@ export default () => {
         <Route path="empleado/*" element={<Empleado />} />
         <Route path="trabajo/*" element={<Trabajo />} />
         <Route path="contrato/*" element={<Contrato />} />
+        <Route path="pasajero/*" element={<Pasajero />} />
+        <Route path="reserva/*" element={<Reserva />} />
+        <Route path="vuelo/*" element={<Vuelo />} />
+        <Route path="asiento/*" element={<Asiento />} />
         {/* jhipster-needle-add-route-path - JHipster will add routes here */}
       </ErrorBoundaryRoutes>
     </div>

@@ -15,7 +15,11 @@
         "tarea": "Tarea",
         "empleado": "Empleado",
         "trabajo": "Trabajo",
-        "contrato": "Contrato"
+        "contrato": "Contrato",
+        "pasajero": "Pasajero",
+        "reserva": "Reserva",
+        "vuelo": "Vuelo",
+        "asiento": "Asiento"
       },
       "account": {
         "main": "Cuenta",
